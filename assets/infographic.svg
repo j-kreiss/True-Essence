@@ -1,0 +1,39 @@
+<svg width="100%" viewBox="0 0 680 560" role="img" style="" xmlns="http://www.w3.org/2000/svg">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Window of Tolerance Infographic</title>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Drei vertikale Zonen: Hyperarousal rot oben, optimale Zone grün mitte, Freeze blau unten</desc>
+
+  <defs>
+    <linearGradient id="red-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C0392B"/>
+      <stop offset="100%" stop-color="#A93226"/>
+    </linearGradient>
+    <linearGradient id="green-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7AB38A"/>
+      <stop offset="100%" stop-color="#5A8F6A"/>
+    </linearGradient>
+    <linearGradient id="blue-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6FA8C9"/>
+      <stop offset="100%" stop-color="#4A7FA8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="200" y="40" width="280" height="130" rx="16" fill="url(#red-g)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <rect x="200" y="178" width="280" height="180" rx="0" fill="url(#green-g)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <rect x="200" y="366" width="280" height="130" rx="16" fill="url(#blue-g)" style="stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <rect x="200" y="40" width="280" height="456" rx="16" fill="none" stroke="#00000012" stroke-width="1" style="fill:none;stroke:rgba(0, 0, 0, 0.07);color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+  <text font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#ffffff" x="340" y="90" text-anchor="middle" opacity="0.95" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.95;font-family:system-ui, sans-serif;font-size:15px;font-weight:600;text-anchor:middle;dominant-baseline:auto">Hyperarousal</text>
+  <text font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#ffffff" x="340" y="112" text-anchor="middle" opacity="0.82" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.82;font-family:system-ui, sans-serif;font-size:12px;font-weight:400;text-anchor:middle;dominant-baseline:auto">Alarm · Kampf · Flucht</text>
+  <text font-family="system-ui, sans-serif" font-size="11" font-weight="400" fill="#ffffff" x="340" y="130" text-anchor="middle" opacity="0.65" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.65;font-family:system-ui, sans-serif;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">Überwältigung, Kontrollverlust</text>
+
+  <text font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#ffffff" x="340" y="256" text-anchor="middle" opacity="0.95" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.95;font-family:system-ui, sans-serif;font-size:15px;font-weight:600;text-anchor:middle;dominant-baseline:auto">Window of Tolerance</text>
+  <text font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#ffffff" x="340" y="278" text-anchor="middle" opacity="0.82" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.82;font-family:system-ui, sans-serif;font-size:12px;font-weight:400;text-anchor:middle;dominant-baseline:auto">Reguliert · präsent · verbunden</text>
+  <text font-family="system-ui, sans-serif" font-size="11" font-weight="400" fill="#ffffff" x="340" y="296" text-anchor="middle" opacity="0.65" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.65;font-family:system-ui, sans-serif;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">Lernen und Beziehung möglich</text>
+
+  <text font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#ffffff" x="340" y="416" text-anchor="middle" opacity="0.95" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.95;font-family:system-ui, sans-serif;font-size:15px;font-weight:600;text-anchor:middle;dominant-baseline:auto">Hypoarousal</text>
+  <text font-family="system-ui, sans-serif" font-size="12" font-weight="400" fill="#ffffff" x="340" y="438" text-anchor="middle" opacity="0.82" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.82;font-family:system-ui, sans-serif;font-size:12px;font-weight:400;text-anchor:middle;dominant-baseline:auto">Erstarrung · Rückzug · Taubheit</text>
+  <text font-family="system-ui, sans-serif" font-size="11" font-weight="400" fill="#ffffff" x="340" y="456" text-anchor="middle" opacity="0.65" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.65;font-family:system-ui, sans-serif;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">Freeze, Dissoziation</text>
+
+  <line x1="200" y1="178" x2="480" y2="178" stroke="#ffffff" stroke-width="0.5" opacity="0.2" style="fill:rgb(0, 0, 0);stroke:rgb(255, 255, 255);color:rgb(0, 0, 0);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.2;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="200" y1="358" x2="480" y2="358" stroke="#ffffff" stroke-width="0.5" opacity="0.2" style="fill:rgb(0, 0, 0);stroke:rgb(255, 255, 255);color:rgb(0, 0, 0);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.2;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+</svg>

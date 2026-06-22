@@ -1,0 +1,118 @@
+<section class="ns-scroll" id="nervous-system" aria-label="Nervensystem-Regulation durch Scrollen">
+  <div class="ns-scroll__track">
+    <div class="ns-scroll__sticky">
+      <p class="ns-scroll__intro" id="ns-intro">Dein Nervensystem</p>
+      <div class="ns-scroll__stage">
+        <svg
+          class="ns-scroll__svg"
+          viewBox="0 0 1000 560"
+          preserveAspectRatio="xMidYMid meet"
+          aria-hidden="true"
+        >
+          <defs>
+            <filter id="ns-glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="6" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+
+          <g class="ns-scroll__connectors"></g>
+          <path class="ns-scroll__path" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <g class="ns-scroll__anchors"></g>
+        </svg>
+
+        <div class="ns-scroll__nodes">
+          <article class="ns-scroll__node ns-scroll__node--above" data-node="0">
+            <div class="ns-scroll__node-icon">
+              <span class="ns-scroll__icon ns-scroll__icon--stress" aria-hidden="true">⚡</span>
+              <span class="ns-scroll__icon ns-scroll__icon--calm" aria-hidden="true">🌿</span>
+            </div>
+            <div class="ns-scroll__node-text">
+              <div class="ns-scroll__state ns-scroll__state--stress">
+                <strong class="ns-scroll__title">Stress</strong>
+                <span class="ns-scroll__desc">Reizüberflutung &amp; alte Wunden</span>
+              </div>
+              <div class="ns-scroll__state ns-scroll__state--calm">
+                <strong class="ns-scroll__title">Wahrnehmen</strong>
+                <span class="ns-scroll__desc">Signale wieder spüren</span>
+              </div>
+            </div>
+          </article>
+          <article class="ns-scroll__node ns-scroll__node--below" data-node="1">
+            <div class="ns-scroll__node-icon">
+              <span class="ns-scroll__icon ns-scroll__icon--stress" aria-hidden="true">🛡️</span>
+              <span class="ns-scroll__icon ns-scroll__icon--calm" aria-hidden="true">🤲</span>
+            </div>
+            <div class="ns-scroll__node-text">
+              <div class="ns-scroll__state ns-scroll__state--stress">
+                <strong class="ns-scroll__title">Anspannung</strong>
+                <span class="ns-scroll__desc">Das System schützt sich</span>
+              </div>
+              <div class="ns-scroll__state ns-scroll__state--calm">
+                <strong class="ns-scroll__title">Sicherheit</strong>
+                <span class="ns-scroll__desc">Schutz erkennen &amp; ehren</span>
+              </div>
+            </div>
+          </article>
+          <article class="ns-scroll__node ns-scroll__node--above" data-node="2">
+            <div class="ns-scroll__node-icon">
+              <span class="ns-scroll__icon ns-scroll__icon--stress" aria-hidden="true">🌫️</span>
+              <span class="ns-scroll__icon ns-scroll__icon--calm" aria-hidden="true">☀️</span>
+            </div>
+            <div class="ns-scroll__node-text">
+              <div class="ns-scroll__state ns-scroll__state--stress">
+                <strong class="ns-scroll__title">Überlebensmodus</strong>
+                <span class="ns-scroll__desc">Kampf, Flucht oder Erstarren</span>
+              </div>
+              <div class="ns-scroll__state ns-scroll__state--calm">
+                <strong class="ns-scroll__title">Klarheit</strong>
+                <span class="ns-scroll__desc">Aus dem Alarm heraustreten</span>
+              </div>
+            </div>
+          </article>
+          <article class="ns-scroll__node ns-scroll__node--below" data-node="3">
+            <div class="ns-scroll__node-icon">
+              <span class="ns-scroll__icon ns-scroll__icon--stress" aria-hidden="true">💔</span>
+              <span class="ns-scroll__icon ns-scroll__icon--calm" aria-hidden="true">✨</span>
+            </div>
+            <div class="ns-scroll__node-text">
+              <div class="ns-scroll__state ns-scroll__state--stress">
+                <strong class="ns-scroll__title">Abgeschnitten</strong>
+                <span class="ns-scroll__desc">Verlust der Verbindung zu dir selbst</span>
+              </div>
+              <div class="ns-scroll__state ns-scroll__state--calm">
+                <strong class="ns-scroll__title">Verbunden</strong>
+                <span class="ns-scroll__desc">Zurück in den eigenen Körper</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="ns-scroll__progress" aria-hidden="true">
+        <span class="ns-scroll__progress-value">0%</span>
+      </div>
+
+      <p class="ns-scroll__hint" aria-hidden="true">
+        <span class="material-symbols-outlined">south</span>
+        Scrollen
+      </p>
+    </div>
+  </div>
+
+  <div class="ns-scroll__outro reveal" id="ns-outro">
+    <span class="ns-scroll__outro-heart material-symbols-outlined" aria-hidden="true">favorite</span>
+    <p class="ns-scroll__outro-eyebrow">Mein Ansatz</p>
+    <h2 class="ns-scroll__outro-title">Ich helfe dir, dich wieder ruhiger zu fühlen.</h2>
+    <p class="ns-scroll__outro-text">
+      Ausgeglichener. Entspannter. Verbunden mit dir selbst — indem wir dein Nervensystem
+      Schritt für Schritt regulieren. Nicht gegen deinen Körper, sondern mit ihm.
+    </p>
+    <button class="btn btn--primary btn--large ns-scroll__outro-cta" type="button" data-modal-open>
+      Gespräch vereinbaren
+    </button>
+  </div>
+</section>

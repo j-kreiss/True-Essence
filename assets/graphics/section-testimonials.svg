@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none" aria-hidden="true">
+  <path d="M120 180 C120 140 155 110 195 110 C235 110 270 140 270 180 L270 220 L120 220 Z" fill="#d4e8da" fill-opacity="0.5"/>
+  <path d="M130 230 L270 230 L270 360 C270 400 235 430 195 430 C155 430 130 400 130 360 Z" fill="#6b9e7a" fill-opacity="0.08" stroke="#6b9e7a" stroke-width="2" stroke-opacity="0.2"/>
+  <text x="195" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#6b9e7a" fill-opacity="0.25">"</text>
+</svg>

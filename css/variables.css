@@ -1,0 +1,67 @@
+:root {
+  /* Farben — Salbeigrün */
+  --color-primary: #6b9e7a;
+  --color-primary-dark: #4a7356;
+  --color-primary-deep: #3d6248;
+  --color-primary-light: #93b89e;
+  --color-primary-fixed: #d4e8da;
+
+  --color-bg: #f4f8f5;
+  --color-bg-light: #eaf2ec;
+  --color-bg-section: #e0ece4;
+  --color-bg-card: #ffffff;
+
+  --color-text: #1a2420;
+  --color-text-secondary: #526358;
+  --color-text-muted: #4a5c50;
+  --color-text-inverse: #ffffff;
+
+  --color-border: rgba(197, 212, 202, 0.45);
+  --color-border-strong: #c5d4ca;
+
+  --color-footer-bg: #2a3d32;
+  --color-overlay: rgba(26, 36, 32, 0.55);
+
+  /* Typografie */
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Abstände */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 5rem;
+  --section-padding-y: clamp(4rem, 5vh, 5rem);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.52);
+  --glass-bg-strong: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.55);
+  --glass-shadow: 0 8px 32px rgba(26, 36, 32, 0.07);
+  --glass-blur: 18px;
+
+  /* Layout */
+  --container-max: 75rem;
+  --container-narrow: 50rem;
+  --gutter: clamp(1.25rem, 4vw, 1.5rem);
+
+  /* Effekte */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+
+  --shadow-soft: 0 20px 40px rgba(44, 62, 55, 0.06);
+  --shadow-card: 0 8px 24px rgba(44, 62, 55, 0.08);
+  --shadow-modal: 0 24px 64px rgba(26, 36, 32, 0.18);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+
+  /* Header */
+  --header-height: 3.75rem;
+}

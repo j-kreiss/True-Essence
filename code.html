@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>True Essence Coaching | Zurück zu deinem wahren Selbst</title>
+<meta content="Spirituelles Coaching für bewusste Menschen: Löse alte Muster, finde innere Klarheit und erinnere dich an dein wahres Selbst." name="description"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#e4f7ff",
+                    "on-primary-fixed": "#001f2a",
+                    "on-tertiary-fixed-variant": "#663e00",
+                    "on-secondary-fixed": "#071e25",
+                    "surface-container-high": "#d8ebf4",
+                    "on-tertiary-fixed": "#2b1700",
+                    "on-secondary-fixed-variant": "#344a51",
+                    "on-tertiary-container": "#492b00",
+                    "surface-tint": "#006685",
+                    "outline": "#6f787e",
+                    "surface-variant": "#d2e6ef",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f2fbff",
+                    "on-primary-fixed-variant": "#004d65",
+                    "secondary-container": "#cee6ef",
+                    "on-surface-variant": "#3f484d",
+                    "on-secondary-container": "#526870",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "primary": "#006685",
+                    "surface-dim": "#cadde6",
+                    "surface-container-highest": "#d2e6ef",
+                    "primary-fixed": "#bfe9ff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f2fbff",
+                    "on-surface": "#0b1e24",
+                    "primary-fixed-dim": "#7fd1f6",
+                    "on-primary-container": "#003648",
+                    "secondary-fixed-dim": "#b3cad3",
+                    "primary-container": "#4fa3c7",
+                    "outline-variant": "#bfc8ce",
+                    "inverse-primary": "#7fd1f6",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#21333a",
+                    "tertiary-fixed-dim": "#feb965",
+                    "surface-bright": "#f2fbff",
+                    "secondary": "#4c6269",
+                    "secondary-fixed": "#cee6ef",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#ddf1fa",
+                    "on-background": "#0b1e24",
+                    "inverse-on-surface": "#e0f4fd",
+                    "tertiary-container": "#cb8d3e",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#865301"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.5rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "32px",
+                    "stack-md": "16px",
+                    "section-gap-mobile": "80px",
+                    "gutter": "24px",
+                    "stack-sm": "8px",
+                    "section-gap-desktop": "120px",
+                    "container-max-width": "1200px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "display": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-shadow {
+            box-shadow: 0 20px 40px rgba(44, 62, 69, 0.06);
+        }
+        .ethereal-blur {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .glsl-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- 1. Navigation -->
+<nav class="fixed top-0 w-full z-50 h-[72px] md:h-20 transition-all duration-300 bg-surface/80 backdrop-blur-md shadow-sm border-b border-outline-variant/10" id="navbar">
+<div class="max-w-7xl mx-auto px-gutter flex justify-between items-center h-full">
+<div class="flex-1">
+<a class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight" href="#">TRUE ESSENCE</a>
+</div>
+<div class="hidden md:flex flex-1 justify-center items-center space-x-8">
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Mein Ansatz</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#ablauf">Ablauf</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#uber-mich">Über mich</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#faq">FAQ</a>
+</div>
+<div class="hidden md:flex flex-1 justify-end items-center">
+<a class="px-6 py-2.5 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:scale-105 transition-transform shadow-md" href="#kontakt">Kennenlerngespräch</a>
+</div>
+<button class="md:hidden p-2 text-primary ml-auto">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- 2. Hero Section -->
+<header class="relative min-h-[100vh] flex items-center pt-20 overflow-hidden bg-surface-container-low justify-center">
+<!-- WebGL Background Placeholder -->
+<canvas class="glsl-canvas" id="hero-canvas"></canvas>
+<div class="max-w-7xl mx-auto px-gutter relative z-10 grid grid-cols-1 lg:grid-cols-[60%_40%] items-center gap-12 mt-12 lg:mt-0 w-full">
+<!-- Left Column: Text & CTAs -->
+<div class="space-y-stack-lg flex flex-col items-start text-left">
+<h1 class="font-display text-headline-lg-mobile md:text-display text-on-surface leading-tight">
+                    Vielleicht bist du nicht blockiert.<br/>Vielleicht versucht dein System seit Jahren nur, dich zu schützen.
+                </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl">
+                    Verstehe dein Nervensystem. Löse alten Stress. Finde zurück in deine natürliche Balance.
+                </p>
+<div class="flex flex-col items-start gap-6 pt-4 w-full">
+<button class="bg-primary text-on-primary text-body-md font-medium px-10 py-4 rounded-full soft-shadow hover:bg-primary/90 transition-all">
+                        Kostenloses Kennenlerngespräch
+                    </button>
+<!-- Status Indicators -->
+<div class="flex flex-wrap justify-start gap-x-6 gap-y-3 pt-2">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md">
+<span class="text-green-500 text-xs">🟢</span> Vor Ort in Berlin
+                        </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md">
+<span class="text-green-500 text-xs">🟢</span> Einzelbegleitung
+                        </div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-md">
+<span class="text-green-500 text-xs">🟢</span> Kostenfreies Erstgespräch
+                        </div>
+</div>
+</div>
+</div>
+<!-- Right Column: Image -->
+<div class="relative w-full h-full min-h-[400px] lg:min-h-[600px] rounded-2xl overflow-hidden soft-shadow">
+<img alt="Serene water landscape" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLueCqki0b4KuCSKj-bUlBEbVUziDfqKvsKAdGC5aCmaAWdHYd0fkGNJlqchhVAedYw2jBC3FwhJPH5QDccI1MMMgMQAM6Crq0CejKvir4CKL589zbCeSursPTCcLu3VcWEkDLIGXodv5pAMRIMhpM8oDl7spOaRXTMrHfdrkprMHR27G4KWV8idP9csDmXl4FnWeI5kPHnnEnO6r5laRJoxpLXEOg4ebaxRefimYTcJGBbP-9rmE2RVZO0"/>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+<span class="material-symbols-outlined text-secondary opacity-70">arrow_downward</span>
+</div>
+</header>
+<!-- 3. Problem Section (2x3 Grid) -->
+<section class="py-24 md:py-32 bg-surface-container">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Kommt dir das bekannt vor?</h2>
+<p class="text-secondary font-body-md max-w-2xl mx-auto">Wenn Selbstoptimierung an ihre Grenzen stößt und die Sehnsucht nach echter Tiefe bleibt.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<div class="flex flex-col p-8 bg-white rounded-xl soft-shadow transition-transform hover:-translate-y-1 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl" style="font-variation-settings: 'FILL' 1;">error_outline</span>
+<p class="font-body-lg text-on-surface">Du hast bereits viel an dir gearbeitet – und trotzdem fehlt etwas.</p>
+</div>
+<div class="flex flex-col p-8 bg-white rounded-xl soft-shadow transition-transform hover:-translate-y-1 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl" style="font-variation-settings: 'FILL' 1;">history</span>
+<p class="font-body-lg text-on-surface">Du gerätst immer wieder in dieselben Mustern.</p>
+</div>
+<div class="flex flex-col p-8 bg-white rounded-xl soft-shadow transition-transform hover:-translate-y-1 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl" style="font-variation-settings: 'FILL' 1;">mask</span>
+<p class="font-body-lg text-on-surface">Du funktionierst nach außen, fühlst dich innerlich aber nicht angekommen.</p>
+</div>
+<div class="flex flex-col p-8 bg-white rounded-xl soft-shadow transition-transform hover:-translate-y-1 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl" style="font-variation-settings: 'FILL' 1;">psychology_alt</span>
+<p class="font-body-lg text-on-surface">Du suchst tiefgreifende Veränderung statt weiterer Selbstoptimierung.</p>
+</div>
+<div class="flex flex-col p-8 bg-white rounded-xl soft-shadow transition-transform hover:-translate-y-1 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl" style="font-variation-settings: 'FILL' 1;">battery_alert</span>
+<p class="font-body-lg text-on-surface">Dein System fühlt sich oft überlastet oder im ständigen Alarmzustand an.</p>
+</div>
+<div class="flex flex-col p-8 bg-white rounded-xl soft-shadow transition-transform hover:-translate-y-1 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary-container mb-4 text-3xl" style="font-variation-settings: 'FILL' 1;">self_improvement</span>
+<p class="font-body-lg text-on-surface">Du sehnst dich nach echter, spürbarer innerer Ruhe und Regulation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Warum das passiert (New Two-Column Section) -->
+<section class="py-24 md:py-32 bg-surface overflow-hidden border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="bg-surface-container-low rounded-2xl p-8 md:p-12 soft-shadow border border-outline-variant/20">
+<div class="flex flex-col gap-8 relative">
+<div class="absolute left-[28px] top-10 bottom-10 w-0.5 bg-primary-container/30 z-0 hidden sm:block"></div>
+<div class="flex items-center gap-6 relative z-10">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center soft-shadow text-2xl flex-shrink-0">⚡</div>
+<div class="font-body-lg font-medium text-on-surface">Stress <span class="text-secondary text-sm block font-normal">Reizüberflutung &amp; alte Wunden</span></div>
+</div>
+<div class="flex items-center gap-6 relative z-10">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center soft-shadow text-2xl flex-shrink-0">🛡️</div>
+<div class="font-body-lg font-medium text-on-surface">Anspannung <span class="text-secondary text-sm block font-normal">Das System schützt sich</span></div>
+</div>
+<div class="flex items-center gap-6 relative z-10">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center soft-shadow text-2xl flex-shrink-0">🌫️</div>
+<div class="font-body-lg font-medium text-on-surface">Überlebensmodus <span class="text-secondary text-sm block font-normal">Kampf, Flucht oder Erstarren</span></div>
+</div>
+<div class="flex items-center gap-6 relative z-10">
+<div class="w-14 h-14 rounded-full bg-white flex items-center justify-center soft-shadow text-2xl flex-shrink-0">❤️</div>
+<div class="font-body-lg font-medium text-on-surface">Abgeschnitten <span class="text-secondary text-sm block font-normal">Verlust der Verbindung zu dir selbst</span></div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-on-surface leading-tight">
+                    Warum das passiert
+                </h2>
+<p class="font-body-lg text-body-lg text-secondary">
+                    Unser Nervensystem ist ein Meisterwerk des Überlebens. Wenn wir chronischem Stress oder emotionalen Verletzungen ausgesetzt waren, lernt unser Körper, sich abzuspalten oder dauerhaft in Alarmbereitschaft zu bleiben.
+                </p>
+<p class="font-body-lg text-body-lg text-secondary">
+                    Das, was du als "Blockade" bezeichnest, ist in Wahrheit ein brillanter Schutzmechanismus deines Systems. Es versucht lediglich, dich vor weiterem Schmerz zu bewahren. Wahre Heilung beginnt, wenn wir diesen Schutz nicht mehr bekämpfen, sondern ihm Sicherheit signalisieren.
+                </p>
+</div>
+</div>
+</section>
+<!-- Animation Section -->
+<section class="w-full h-[400px] relative overflow-hidden">
+<!-- STITCH_SHADER_START:ANIMATION_11 class="absolute inset-0 w-full h-full" -->
+<div class="absolute inset-0 w-full h-full" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_11" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_11');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+varying vec2 v_texCoord;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Soft, organic light flow
+    float noise = sin(uv.x * 2.5 + u_time * 0.3) * cos(uv.y * 2.0 + u_time * 0.2);
+    noise += sin(uv.y * 3.5 - u_time * 0.15) * cos(uv.x * 3.0 + u_time * 0.4);
+    
+    // True Essence color palette integration
+    vec3 color1 = vec3(0.949, 0.984, 1.0); // Very light blue (#F2FBFF)
+    vec3 color2 = vec3(0.812, 0.906, 0.941); // Soft accent blue (#CFE7F0)
+    
+    vec3 finalColor = mix(color1, color2, noise * 0.15 + 0.1);
+    
+    // Add a gentle vignette effect for focus
+    float dist = distance(uv, vec2(0.5));
+    finalColor *= (1.1 - smoothstep(0.0, 1.0, dist) * 0.2);
+    
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_11 -->
+</section>
+<!-- 5. Die eigentliche Lösung (Full Width) -->
+<section class="py-24 md:py-32 relative overflow-hidden bg-surface-container-lowest border-y border-outline-variant/20 soft-shadow flex items-center justify-center">
+<div class="absolute inset-0 bg-gradient-to-b from-surface-bright via-surface-container to-surface-bright opacity-50 z-0"></div>
+<div class="max-w-4xl mx-auto px-gutter relative z-10 text-center">
+<h2 class="font-display text-4xl md:text-6xl lg:text-[80px] text-primary leading-tight tracking-tight">
+                Weniger kämpfen.<br/>Mehr ankommen.
+            </h2>
+</div>
+</section>
+<!-- 6. So arbeiten wir (Updated 4 Phases) -->
+<section class="py-24 md:py-32 bg-surface-container-low" id="ablauf">
+<div class="max-w-7xl mx-auto px-gutter text-center space-y-stack-lg mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface">Mein Weg der Begleitung</h2>
+</div>
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 relative">
+<!-- Step 1: Verstehen -->
+<div class="p-8 bg-white/50 rounded-2xl border border-outline-variant/30 hover:bg-white transition-all group">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">psychology</span>
+<div class="text-primary font-display text-2xl mb-2">01</div>
+<h3 class="font-headline-sm text-on-surface mb-3">Verstehen</h3>
+<p class="font-body-md text-on-surface-variant">Wir blicken auf die Schutzmechanismen deines Nervensystems und entwickeln Mitgefühl.</p>
+</div>
+</div>
+<!-- Step 2: Erkennen -->
+<div class="p-8 bg-white/50 rounded-2xl border border-outline-variant/30 hover:bg-white transition-all group">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">visibility</span>
+<div class="text-primary font-display text-2xl mb-2">02</div>
+<h3 class="font-headline-sm text-on-surface mb-3">Erkennen</h3>
+<p class="font-body-md text-on-surface-variant">Wir identifizieren alte Muster und Blockaden im Hier und Jetzt, ohne sie zu verurteilen.</p>
+</div>
+</div>
+<!-- Step 3: Regulieren -->
+<div class="p-8 bg-white/50 rounded-2xl border border-outline-variant/30 hover:bg-white transition-all group">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">waves</span>
+<div class="text-primary font-display text-2xl mb-2">03</div>
+<h3 class="font-headline-sm text-on-surface mb-3">Regulieren</h3>
+<p class="font-body-md text-on-surface-variant">Du lernst, deinem Körper wieder Sicherheit zu signalisieren und dein System zu entladen.</p>
+</div>
+</div>
+<!-- Step 4: Integrieren -->
+<div class="p-8 bg-white/50 rounded-2xl border border-outline-variant/30 hover:bg-white transition-all group">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">join_inner</span>
+<div class="text-primary font-display text-2xl mb-2">04</div>
+<h3 class="font-headline-sm text-on-surface mb-3">Integrieren</h3>
+<p class="font-body-md text-on-surface-variant">Aus einem regulierten Zustand heraus verankerst du neue, heilsame Erfahrungen im Alltag.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Über mich (Preserved mostly) -->
+<section class="py-24 md:py-32 bg-surface" id="uber-mich">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-[40%_60%] gap-12 md:gap-20 items-center">
+<div class="relative group">
+<img alt="Portrait" class="rounded-2xl w-full soft-shadow object-cover aspect-[4/5]" src="https://lh3.googleusercontent.com/aida/AP1WRLueCqki0b4KuCSKj-bUlBEbVUziDfqKvsKAdGC5aCmaAWdHYd0fkGNJlqchhVAedYw2jBC3FwhJPH5QDccI1MMMgMQAM6Crq0CejKvir4CKL589zbCeSursPTCcLu3VcWEkDLIGXodv5pAMRIMhpM8oDl7spOaRXTMrHfdrkprMHR27G4KWV8idP9csDmXl4FnWeI5kPHnnEnO6r5laRJoxpLXEOg4ebaxRefimYTcJGBbP-9rmE2RVZO0"/>
+<div class="absolute -bottom-6 -right-6 p-6 bg-white/90 ethereal-blur rounded-xl soft-shadow max-w-[200px] hidden lg:block">
+<p class="font-headline-sm text-primary italic text-base leading-relaxed">"Der Anker liegt immer in dir."</p>
+</div>
+</div>
+<div class="space-y-stack-md">
+<h2 class="font-headline-md text-headline-md text-on-surface">Über mich</h2>
+<div class="space-y-6 font-body-lg text-body-lg text-secondary">
+<p>Nach über einem Jahrzehnt in der Begleitung von Menschen habe ich gelernt, dass die Antworten, die wir suchen, selten in neuen Konzepten liegen, sondern in der Stille unseres eigenen Seins und in der Weisheit unseres Körpers.</p>
+<p>Meine Arbeit verbindet intuitive Klarheit mit fundiertem Wissen über Trauma und Nervensystemregulation. Ich begleite dich nicht zu einem neuen Ziel, sondern zurück in die Sicherheit deines eigenen Körpers.</p>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-medium hover:gap-4 transition-all duration-300 pt-4" href="#">
+                    Mehr über mich <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 8. Testimonials (Preserved) -->
+<section class="py-24 md:py-32 bg-surface-container">
+<div class="max-w-7xl mx-auto px-gutter">
+<h2 class="font-headline-md text-center mb-16">Erfahrungen</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 bg-white rounded-2xl soft-shadow space-y-4">
+<div class="text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<p class="font-body-md italic text-on-surface-variant leading-relaxed">
+                        "Die Sitzungen haben mir geholfen, eine Tiefe in mir zu entdecken, die ich zwar immer geahnt, aber nie erreicht hatte. Absolute Herzensempfehlung."
+                    </p>
+<div class="pt-4 font-label-md text-secondary">Maria S., Berlin</div>
+</div>
+<div class="p-8 bg-white rounded-2xl soft-shadow space-y-4">
+<div class="text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<p class="font-body-md italic text-on-surface-variant leading-relaxed">
+                        "Endlich habe ich aufgehört, mich selbst reparieren zu wollen. Ich fühle mich heute so viel lebendiger und klarer als je zuvor."
+                    </p>
+<div class="pt-4 font-label-md text-secondary">Thomas K., München</div>
+</div>
+<div class="p-8 bg-white rounded-2xl soft-shadow space-y-4">
+<div class="text-primary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+</div>
+<p class="font-body-md italic text-on-surface-variant leading-relaxed">
+                        "Die Ruhe und Klarheit in der Begleitung ist außergewöhnlich. Man fühlt sich vom ersten Moment an gesehen und sicher."
+                    </p>
+<div class="pt-4 font-label-md text-secondary">Lena M., Zürich</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. FAQ Section -->
+<section class="py-24 md:py-32 bg-surface" id="faq">
+<div class="max-w-[800px] mx-auto px-gutter space-y-12">
+<h2 class="font-headline-md text-center">Häufige Fragen</h2>
+<div class="space-y-4">
+<div class="border-b border-outline-variant/30 pb-4">
+<button class="w-full flex justify-between items-center text-left py-4 group focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-sm text-on-surface text-lg">Wie lange dauert ein Coaching-Prozess?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="hidden pt-2 pb-4 text-on-surface-variant font-body-md">
+                        Jeder Weg ist individuell. Oft reichen schon 3-5 intensive Sitzungen für einen signifikanten Durchbruch, während tiefergehende Prozesse über mehrere Monate begleitet werden können.
+                    </div>
+</div>
+<div class="border-b border-outline-variant/30 pb-4">
+<button class="w-full flex justify-between items-center text-left py-4 group focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-sm text-on-surface text-lg">Ist das Coaching auch online möglich?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="hidden pt-2 pb-4 text-on-surface-variant font-body-md">
+                        Ja, die Arbeit auf energetischer Ebene und die Regulation des Nervensystems funktionieren online per Zoom genauso effektiv wie vor Ort. Viele Klienten schätzen die gewohnte Umgebung ihres Zuhauses.
+                    </div>
+</div>
+<div class="border-b border-outline-variant/30 pb-4">
+<button class="w-full flex justify-between items-center text-left py-4 group focus:outline-none" onclick="this.nextElementSibling.classList.toggle('hidden'); this.querySelector('.arrow').classList.toggle('rotate-180')">
+<span class="font-headline-sm text-on-surface text-lg">Was unterscheidet diesen Ansatz von klassischer Therapie?</span>
+<span class="material-symbols-outlined arrow transition-transform duration-300">expand_more</span>
+</button>
+<div class="hidden pt-2 pb-4 text-on-surface-variant font-body-md">
+                        Während klassische Therapie oft auf der kognitiven Ebene arbeitet, beziehen wir intensiv den Körper und das Nervensystem mit ein. Wir arbeiten ressourcenorientiert im Hier und Jetzt.
+                    </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Abschluss CTA -->
+<section class="py-32 md:py-48 bg-primary text-on-primary" id="kontakt">
+<div class="max-w-7xl mx-auto px-gutter text-center space-y-stack-lg">
+<h2 class="font-display text-headline-lg-mobile md:text-headline-lg leading-tight">
+                Bereit für den nächsten Schritt?
+            </h2>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto opacity-90">
+                Lass uns in einem unverbindlichen Gespräch herausfinden, wie ich dich auf deinem Weg zurück zu deiner Essenz begleiten kann.
+            </p>
+<div class="pt-12">
+<button class="bg-white text-primary px-12 py-5 rounded-full font-label-md text-lg shadow-xl hover:scale-105 transition-all duration-300 flex items-center gap-3 mx-auto">
+                    Jetzt Gespräch vereinbaren
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 11. Footer -->
+<footer class="w-full bg-inverse-surface text-inverse-on-surface pt-20 pb-10">
+<div class="max-w-7xl mx-auto px-gutter grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-24 mb-16">
+<!-- Column 1 -->
+<div class="space-y-6">
+<a class="font-headline-sm text-inverse-primary font-bold text-2xl tracking-tight" href="#">TRUE ESSENCE</a>
+<p class="font-body-md text-white/70 leading-relaxed">
+                    Zurück zu dir. Begleitung für innere Klarheit, Nervensystemregulation und tiefgreifende Veränderung.
+                </p>
+</div>
+<!-- Column 2 -->
+<div class="space-y-6">
+<h4 class="font-label-md text-white tracking-widest uppercase text-xs">Navigation</h4>
+<div class="flex flex-col gap-4 font-body-md">
+<a class="hover:text-inverse-primary transition-colors" href="#">Mein Ansatz</a>
+<a class="hover:text-inverse-primary transition-colors" href="#uber-mich">Über mich</a>
+<a class="hover:text-inverse-primary transition-colors" href="#ablauf">Ablauf</a>
+<a class="hover:text-inverse-primary transition-colors" href="#faq">FAQ</a>
+<a class="hover:text-inverse-primary transition-colors" href="#kontakt">Kontakt</a>
+</div>
+</div>
+<!-- Column 3 -->
+<div class="space-y-6">
+<h4 class="font-label-md text-white tracking-widest uppercase text-xs">Kontakt</h4>
+<div class="flex flex-col gap-4 font-body-md">
+<a class="hover:text-inverse-primary transition-colors flex items-center gap-2" href="mailto:hello@true-essence.de">
+<span class="material-symbols-outlined text-sm">mail</span> hello@true-essence.de
+                    </a>
+<p class="text-white/70 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">call</span> +49 123 456 789
+                    </p>
+<p class="text-white/70 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">location_on</span> Berlin &amp; Online
+                    </p>
+<div class="flex gap-4 pt-4">
+<a class="hover:text-inverse-primary transition-colors" href="#">Instagram</a>
+<a class="hover:text-inverse-primary transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Bar -->
+<div class="max-w-7xl mx-auto px-gutter pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/50">
+<p>© 2026 True Essence</p>
+<div class="flex gap-6">
+<a class="hover:text-white transition-colors" href="#">Impressum</a>
+<a class="hover:text-white transition-colors" href="#">Datenschutz</a>
+<a class="hover:text-white transition-colors" href="#">Cookie-Einstellungen</a>
+</div>
+</div>
+</footer>
+<script>
+        // Setup minimal WebGL context for the shader animation placeholder
+        const canvas = document.getElementById('hero-canvas');
+        if (canvas) {
+            const gl = canvas.getContext('webgl');
+            if (gl) {
+                // Placeholder to represent the shader logic from <webgl-shader src="{{DATA:ANIMATION:ANIMATION_8}}" class=""></webgl-shader>
+                // Real implementation would compile the shader and run requestAnimationFrame
+                canvas.setAttribute('data-shader-source', '<webgl-shader src="{{DATA:ANIMATION:ANIMATION_8}}" class=""></webgl-shader>');
+            }
+        }
+    </script>
+</body></html>

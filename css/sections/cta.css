@@ -1,0 +1,31 @@
+.cta {
+  background: linear-gradient(
+    145deg,
+    var(--color-primary-dark) 0%,
+    color-mix(in srgb, var(--color-primary-dark) 85%, #1a2420) 100%
+  );
+  text-align: center;
+}
+
+.cta__glass {
+  max-width: 36rem;
+  margin-inline: auto;
+  text-align: center;
+  background: color-mix(in srgb, var(--glass-bg-strong) 75%, rgba(255, 255, 255, 0.15));
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.cta__glass h2 {
+  margin-bottom: var(--space-sm);
+}
+
+.cta__subtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  margin-bottom: var(--space-lg);
+}
+
+.cta__glass .btn--primary {
+  margin-inline: auto;
+}

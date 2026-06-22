@@ -1,0 +1,40 @@
+.quote--fullbleed {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(
+    135deg,
+    var(--color-bg-light) 0%,
+    var(--color-primary-fixed) 45%,
+    var(--color-bg-section) 100%
+  );
+}
+
+.quote__glass {
+  max-width: 28rem;
+  margin-inline: auto;
+  text-align: center;
+  padding: var(--space-xl) var(--space-lg);
+}
+
+.quote__text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 4.5vw, 3rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+}
+
+.quote__text span {
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .quote__text span {
+    display: inline;
+  }
+
+  .quote__text span + span::before {
+    content: " ";
+  }
+}
