@@ -1,83 +1,133 @@
-.about__grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-lg);
-  align-items: center;
-}
-
-.about__image-wrap {
-  position: relative;
-  padding: 0;
-  overflow: hidden;
-  aspect-ratio: 4 / 5;
-  max-height: min(48vh, 22rem);
-}
-
-.about__image-wrap.glass-panel {
-  padding: 0;
-}
-
-.about__image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: calc(var(--radius-lg) - 1px);
-}
-
-.about__quote-card {
-  position: absolute;
-  bottom: var(--space-md);
-  right: var(--space-md);
-  max-width: 11rem;
-  padding: var(--space-sm) var(--space-md);
-  background: var(--glass-bg-strong);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
-  border-radius: var(--radius-md);
-  border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-shadow);
-  font-family: var(--font-serif);
-  font-style: italic;
-  color: var(--color-primary);
-  font-size: 0.875rem;
-  line-height: 1.45;
-}
-
-.about__content .eyebrow {
-  text-align: left;
-}
-
-.about__content .prose {
+/* Shared prose in about / essence sections */
+.about__prose {
   color: var(--color-text-secondary);
 }
 
-.about__link {
-  display: inline-flex;
+.about__prose p {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.about__prose p + p {
+  margin-top: var(--space-sm);
+}
+
+.about__prose strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.section__body .section__intro {
+  text-align: left;
+}
+
+/* Panel — matches process__content rhythm */
+.about__panel {
+  padding: clamp(1.25rem, 2.5vw, 1.5rem);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg-section);
+  border: 1px solid var(--color-border);
+}
+
+/* Meine Arbeit */
+.about-work__icon {
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  color: var(--color-primary);
+  font-variation-settings: "FILL" 0, "wght" 300;
+}
+
+/* Non-Dualität */
+.about-nonduality__wrap {
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+}
+
+/* Warum True Essence */
+.about-why__wrap {
+  max-width: var(--container-max);
+  margin-inline: auto;
+}
+
+.about-why__prose {
+  max-width: 40rem;
+  margin-inline: auto;
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.about-why__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-sm);
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.about-why__item {
+  display: flex;
+  flex-direction: column;
   align-items: center;
   gap: var(--space-xs);
-  margin-top: var(--space-md);
+  padding: var(--space-md);
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about-why__item .material-symbols-outlined {
+  font-size: 1.5rem;
   color: var(--color-primary);
-  font-weight: 500;
-  transition: gap var(--transition-base);
 }
 
-.about__link:hover {
-  gap: var(--space-sm);
+/* Essenz — glass quote block */
+.about-essence__glass {
+  max-width: 36rem;
+  margin-inline: auto;
+  padding: clamp(1.75rem, 4vw, 2.5rem);
+  text-align: center;
 }
 
-@media (min-width: 900px) {
-  .about__grid {
-    grid-template-columns: 0.85fr 1.15fr;
-    gap: var(--space-xl);
-  }
-
-  .about__image-wrap {
-    max-height: min(58vh, 26rem);
-  }
+.about-essence__glass .eyebrow {
+  text-align: center;
 }
 
-@media (max-width: 899px) {
-  .about__quote-card {
-    display: none;
+.about-essence__quote {
+  margin: var(--space-md) 0 0;
+  border: none;
+}
+
+.about-essence__quote p {
+  font-family: var(--font-serif);
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+/* Abschluss */
+.about-closing__wrap {
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+}
+
+.about-closing__prose {
+  text-align: center;
+}
+
+.about-closing__prose p {
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.about-closing__action {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-lg);
+}
+
+@media (min-width: 640px) {
+  .about-why__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
